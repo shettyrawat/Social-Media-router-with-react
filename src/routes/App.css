@@ -1,0 +1,33 @@
+.appContainer {
+    display: flex;
+    background-color: rgb(249, 249, 249);
+}
+.hfContainer{
+    width: 100%;
+}
+.sidebar{
+min-height: 800px;
+}
+.postCard{
+    margin: 15px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+.hastage{
+    margin: 4px;
+}
+.reactionCss{
+    margin-top: 5px;
+    
+}
+.createPost{
+    width: 80%;
+    margin: 10%;
+
+}
+.welcomeCss{
+    margin: 100px 0 ;
+}
+.spinner{
+    margin: 10% 0;
+}
